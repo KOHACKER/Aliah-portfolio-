@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mugisha Aliah — The Jealousy Boy portfolio</title>
+  <script>
+    function selectLang(lang) {
+      document.getElementById('lang-screen').style.display = 'none';
+      document.getElementById('main-content').style.display = 'block';
+      document.getElementById('chosen-lang').innerText = "Language: " + lang;
+    }
+  </script>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background:#0f172a; color:white;">
+
+  <!-- Language Selection Screen -->
+  <div id="lang-screen" style="width:100%; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; background:#111827; color:white;">
+    <h1 style="color:#22c55e; margin-bottom:30px;">Choose your Jealousy Language 🌍</h1>
+    <button onclick="selectLang('English Jealousy')" 
+            style="background:#22c55e; border:none; padding:15px 30px; margin:10px; border-radius:8px; font-size:18px; cursor:pointer;">
+      English Jealousy 🇬🇧
+    </button>
+    <button onclick="selectLang('Love Language')" 
+            style="background:#f43f5e; border:none; padding:15px 30px; margin:10px; border-radius:8px; font-size:18px; cursor:pointer;">
+      Love Language ❤️
+    </button>
+    <button onclick="selectLang('Drama Language')" 
+            style="background:#facc15; border:none; padding:15px 30px; margin:10px; border-radius:8px; font-size:18px; cursor:pointer;">
+      Drama Language 🎭
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content" style="display:none;">
+    
+    <!-- Top Image -->
+    <div style="width:100%; height:50vh; overflow:hidden; position:relative;">
+      <img src="portrait.jpg" alt="Mugisha Aliah" 
+           style="width:100%; height:100%; object-fit:cover; filter:brightness(70%);">
+      <h1 style="position:absolute; bottom:20px; left:20px; font-size:28px; color:#22c55e; margin:0;">
+        Hi, I'm Mugisha Aliah<br>
+        <span style="font-size:18px; color:#facc15;">The Jealousy Boy 🌚</span>
+      </h1>
+    </div>
+
+    <!-- Language Info -->
+    <div style="padding:15px; font-size:14px; color:#94a3b8;" id="chosen-lang"></div>
+
+    <!-- About -->
+    <div style="padding:20px;">
+      <h2 style="color:#22c55e;">About Me</h2>
+      <p style="background:#1e293b; padding:15px; border-radius:10px;">
+        I specialize in:<br>
+        • Overthinking messages until 3 AM 🌙 <br>
+        • Becoming jealous of Wi-Fi routers 📶 <br><p></p><br>
+        • Dramatic pauses during conversations 🤦 <br><p></p><br>
+        • Accidentally turning birthdays into soap operas 🎂 <br><p></p><br>
+        • Writing novels out of text messages ✍️ <br><p></p><br>
+        • Secretly competing with girlfriends for attention 💘
+      </p>
+    </div>
+
+    <!-- Featured Projects -->
+    <div style="padding:20px;">
+      <h2 style="color:#22c55e;">Featured Projects</h2>
+      <ul style="background:#1e293b; padding:15px; border-radius:10px; list-style:none;">
+        <li>Project “Green-Eyed Monster” — A real-time jealousy detector 😡</li><br><p></p><br><br><p></p><br>
+        <li>Project “December Drama” — Ruining parties since 2023 🎉</li><br><p></p><br><br><p></p><br>
+        <li>Project “Message Refresh” — Reloading WhatsApp every 2 seconds 🔄</li><br><p></p><br><br><p></p><br>
+        <li>Project “Birthday Crisis” — Soap opera episodes disguised as cakes 🎭</li><br><p></p><br><br><p></p><br>
+        <li>Project “The Silent Treatment” — World’s longest dramatic pause 🕒</li><br><p></p><br><br><p></p><br>
+        <li>Project “Staring at Phone” — 5-hour daily meditation 📱</li><br><p></p><br>
+      </ul>
+    </div>
+
+    <!-- Footer -->
+    <div style="text-align:center; padding:20px; color:#94a3b8;">
+      Made with ❤️, jealousy, and a little too much free time.
+    </div>
+    <div style="padding-left: 10px;">
+        <p>warning never dare touching on Sonia else I'll show you how I'll smash you😡😡.</p>
+    </div>
+  </div>
+
+</body>
+</html>
